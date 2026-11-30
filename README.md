@@ -105,18 +105,12 @@ Technology companies that allow remote work in Japan.
 
 ## Contributing
 
-Pull request 歓迎です。以下の条件を満たしていれば、積極的にマージします。新しい会社は上に追加してください！
+このforkは個人用の絞り込みスナップショットです。会社情報の追加・修正は本家 [remote-jp/remote-in-japan](https://github.com/remote-jp/remote-in-japan) へお願いします。
 
-- 日本に拠点がある
-- テクノロジー企業である
-- リモートワークを部分的に導入している（完全リモートでなくても可）
+このforkの収録基準は以下の2つです。
 
-会社の情報は、以下のファイルに追加してください。
-
-- [README.md](https://github.com/remote-jp/remote-in-japan/blob/main/README.md) 日本語のバージョンです
-- [README.en.md](https://github.com/remote-jp/remote-in-japan/blob/main/README.en.md) 英語のバージョンです
-
-[remotework.jp](https://remotework.jp/) のページは README から[自動生成](https://github.com/remote-jp/remote-in-japan/blob/main/docs/upsert_data_by_readme.rb)されるため、README のみの追加で OK です！
+- フルリモートである（定義は下記の通り）
+- 自社開発・自社プロダクトが主事業である（受託・コンサル・インテグレーション・開発支援が主の会社は除く）
 
 ### フルリモートについて
 
