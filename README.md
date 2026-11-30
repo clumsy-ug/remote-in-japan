@@ -1,10 +1,10 @@
 # remote-in-japan
 
-> **Fork note (clumsy-ug):** This is a personal fork of [remote-jp/remote-in-japan](https://github.com/remote-jp/remote-in-japan), filtered as of 2026-11-30.
-> Original list: 217 companies → full-remote only (👌 in the original list: all employees remote-capable, location-free in principle): 124 → **in-house product development only: 90 companies kept in this fork.**
-> Excluded: companies whose main business is contract development / consulting / integration / development support (20), and mixed or unclear cases (14). Judged from the descriptions in this README only; not verified against official business breakdowns. Hiring status and per-team remote conditions need checking on each company's own careers page.
-> The original “フルリモート” column has been removed from the table — every company below is full-remote. README.en.md has been removed from this fork (Japanese only).
-> 元リストの説明・各社の記述は upstream のまま。このforkでの変更は、絞り込み・フルリモート列の削除・この注記と、生成スクリプト（docs/upsert_data_by_readme.rb）の列削除への追随のみ。
+> **Fork note (clumsy-ug):** [remote-jp/remote-in-japan](https://github.com/remote-jp/remote-in-japan) の個人用fork。2026-11-30時点の絞り込み。
+> 元リスト217社 → フルリモートのみ（元リストの👌＝全社員リモート可・原則として勤務場所が自由）124社 → **自社開発のみ：90社を収録。**
+> 除外：受託・コンサル・インテグレーション・開発支援が主事業の会社（20社）と、両方ある／説明だけでは判断できない会社（14社）。判定はこのREADMEの説明文のみに基づき、公式の事業内訳では未検証。採用状況やチームごとのリモート条件は各社の採用ページで要確認。
+> 元の「フルリモート」列は削除済み（収録企業は全てフルリモート）。README.en.mdはこのforkから削除済み（日本語のみ）。
+> 元リストの説明・各社の記述は upstream のまま。このforkでの変更は、絞り込み・フルリモート列と英語版の削除・Contributing節の書き換え・この注記と、生成スクリプト（docs/upsert_data_by_readme.rb）の列削除への追随のみ。
 
 リモートワークを採用している日本のテクノロジー企業のまとめ。
 
