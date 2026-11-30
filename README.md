@@ -3,14 +3,12 @@
 > **Fork note (clumsy-ug):** This is a personal fork of [remote-jp/remote-in-japan](https://github.com/remote-jp/remote-in-japan), filtered as of 2026-11-30.
 > Original list: 217 companies → full-remote only (👌 in the original list: all employees remote-capable, location-free in principle): 124 → **in-house product development only: 90 companies kept in this fork.**
 > Excluded: companies whose main business is contract development / consulting / integration / development support (20), and mixed or unclear cases (14). Judged from the descriptions in this README only; not verified against official business breakdowns. Hiring status and per-team remote conditions need checking on each company's own careers page.
-> The original “フルリモート” column has been removed from the table — every company below is full-remote. README.en.md is filtered the same way (54 of the 90 have an English entry upstream).
+> The original “フルリモート” column has been removed from the table — every company below is full-remote. README.en.md has been removed from this fork (Japanese only).
 > 元リストの説明・各社の記述は upstream のまま。このforkでの変更は、絞り込み・フルリモート列の削除・この注記と、生成スクリプト（docs/upsert_data_by_readme.rb）の列削除への追随のみ。
 
 リモートワークを採用している日本のテクノロジー企業のまとめ。
 
 Technology companies that allow remote work in Japan.
-
-[\[Click here for English\]](README.en.md)
 
 | 会社名                                                                 | 説明                                                                                                                                                                                                                                                                                                                                                             |
 | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

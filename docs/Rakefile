@@ -1,8 +1,8 @@
 task default: 'test'
 
-desc 'Upsert company data from English/Japanese README'
+desc 'Upsert company data from Japanese README'
+# Fork change: README.en.md was removed from this fork, so only Japanese is generated.
 task :upsert_data_by_readme do
-  ruby "upsert_data_by_readme.rb en"
   ruby "upsert_data_by_readme.rb ja"
 end
 
