@@ -93,7 +93,9 @@ readme.each.with_index(1) do |line, index|
 
   # Fetch company description from 2nd cell and categories from the other cell(s)
   description    = Kramdown::Document.new(cells[2].strip).to_html.strip
-  is_full_remote = cells[3].include?('ok') ? 'full_remote' : ''
+  # Fork change: this fork lists full-remote companies only and the README
+  # tables no longer have a full-remote column, so every entry is full_remote.
+  is_full_remote = 'full_remote'
 
   # Generate Jekyll post with fetched company data above
   company = <<~COMPANY_PAGE
