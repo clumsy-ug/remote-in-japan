@@ -1,6 +1,6 @@
 # remote-in-japan
 
-## このforkについて
+## このforkについて（fork独自の説明）
 
 [remote-jp/remote-in-japan](https://github.com/remote-jp/remote-in-japan) の個人用fork。2026-11-30時点の絞り込み。
 
@@ -29,6 +29,10 @@
 - 生成スクリプト（docs/upsert_data_by_readme.rb）を列削除に追随
 
 元リストの説明・各社の記述は upstream のまま。
+
+---
+
+**ここから下は本家README**（各社の説明は本家のまま、会社一覧はこのforkの基準で絞り込み済み）
 
 
 リモートワークを採用している日本のテクノロジー企業のまとめ。
